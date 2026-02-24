@@ -1,4 +1,5 @@
 require "cenit/oauth_app/version"
+require "cenit/build_in_apps"
 
 module Cenit
   module OauthApp

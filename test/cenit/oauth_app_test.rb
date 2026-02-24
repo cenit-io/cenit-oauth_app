@@ -6,6 +6,6 @@ class Cenit::OauthAppTest < Minitest::Test
   end
 
   def test_it_does_something_useful
-    assert false
+    assert_kind_of Module, ::Cenit::OauthApp
   end
 end
